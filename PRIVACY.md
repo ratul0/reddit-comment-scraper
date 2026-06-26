@@ -58,4 +58,4 @@ The extension requests only the permissions it needs to function:
 
 ## Contact
 
-Questions about this policy? Contact: <your email>
+Questions about this policy? Contact: ratulcse27@gmail.com

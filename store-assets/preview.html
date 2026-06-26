@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Reddit Comment Scraper — Store Preview</title>
+    <!-- Reuse the real extension styles -->
+    <link rel="stylesheet" href="../src/popup.css" />
+    <style>
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+      }
+
+      /* Fixed Chrome Web Store canvas */
+      .canvas {
+        width: 1280px;
+        height: 800px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: radial-gradient(
+            1200px 600px at 50% -10%,
+            #fff3ee 0%,
+            rgba(255, 243, 238, 0) 60%
+          ),
+          linear-gradient(135deg, #fef2ec 0%, #f4f5f7 55%, #eef0f3 100%);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          Helvetica, Arial, sans-serif;
+        overflow: hidden;
+        position: relative;
+      }
+
+      .pitch {
+        position: absolute;
+        left: 96px;
+        top: 50%;
+        transform: translateY(-50%);
+        max-width: 440px;
+      }
+
+      .pitch__badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 13px;
+        font-weight: 700;
+        color: #ff4500;
+        background: #fff;
+        border: 1px solid #ffd5c2;
+        border-radius: 999px;
+        padding: 7px 14px;
+        box-shadow: 0 4px 14px rgba(255, 69, 0, 0.12);
+      }
+
+      .pitch__badge .dot {
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background: #ff4500;
+      }
+
+      .pitch h2 {
+        font-size: 40px;
+        line-height: 1.1;
+        font-weight: 800;
+        color: #1a1a1b;
+        margin: 22px 0 16px;
+        letter-spacing: -0.02em;
+      }
+
+      .pitch h2 span {
+        color: #ff4500;
+      }
+
+      .pitch p {
+        font-size: 17px;
+        line-height: 1.5;
+        color: #55555c;
+        margin: 0 0 22px;
+      }
+
+      .pitch ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: grid;
+        gap: 12px;
+      }
+
+      .pitch li {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 15px;
+        font-weight: 600;
+        color: #2a2a2e;
+      }
+
+      .pitch li::before {
+        content: "";
+        width: 22px;
+        height: 22px;
+        flex: 0 0 auto;
+        border-radius: 50%;
+        background: #ff4500
+          url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E")
+          center / 13px no-repeat;
+      }
+
+      /* The popup itself, mirroring src/popup.css body rules */
+      .popup-stage {
+        position: absolute;
+        right: 150px;
+        top: 50%;
+        transform: translateY(-50%);
+      }
+
+      .popup {
+        width: 420px;
+        background: #fff;
+        color: #1a1a1b;
+        font-size: 13px;
+        padding: 14px;
+        border-radius: 18px;
+        box-shadow: 0 30px 70px rgba(20, 20, 30, 0.22),
+          0 6px 18px rgba(20, 20, 30, 0.12);
+        border: 1px solid #e6e6eb;
+      }
+
+      /* Keep the result list height sensible for the static shot */
+      .popup .results {
+        max-height: 430px;
+        overflow: hidden;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="canvas">
+      <div class="pitch">
+        <span class="pitch__badge"><span class="dot"></span> Reddit Comment Scraper</span>
+        <h2>Scrape any Reddit thread in <span>one click</span></h2>
+        <p>
+          Capture the full comment thread of the post you're viewing and export
+          it to CSV, JSON, or your clipboard — all locally in your browser.
+        </p>
+        <ul>
+          <li>Threaded view with authors, scores &amp; timestamps</li>
+          <li>Export to CSV, JSON, or clipboard</li>
+          <li>100% local — no servers, no tracking</li>
+        </ul>
+      </div>
+
+      <div class="popup-stage">
+        <div class="popup" id="popup">
+          <header class="header">
+            <div class="brand">
+              <span class="dot"></span>
+              <h1>Comment Scraper</h1>
+            </div>
+            <span id="countChip" class="chip">0</span>
+          </header>
+
+          <nav class="tabs" role="tablist">
+            <button class="tab tab--active" data-tab="scrape" role="tab">Scrape</button>
+            <button class="tab" data-tab="settings" role="tab">Settings</button>
+            <button class="tab" data-tab="history" role="tab">History</button>
+          </nav>
+
+          <section class="panel" data-panel="scrape">
+            <div id="status" class="status status--ok"></div>
+
+            <button class="btn btn--primary">Scrape Comments</button>
+
+            <div id="exportRow" class="export-row">
+              <button class="btn btn--ghost">CSV</button>
+              <button class="btn btn--ghost">JSON</button>
+              <button class="btn btn--ghost">Copy</button>
+            </div>
+
+            <div id="results" class="results" aria-live="polite"></div>
+          </section>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      // --- Chrome API stubs (harmless; popup logic can run against these) ---
+      const SAMPLE_TAB = {
+        id: 1,
+        active: true,
+        title:
+          "What's a small habit that quietly improved your life? : r/AskReddit",
+        url:
+          "https://www.reddit.com/r/AskReddit/comments/1abcd23/whats_a_small_habit_that_quietly_improved_your_life/",
+      };
+
+      const DEFAULT_SETTINGS = {
+        scores: true,
+        threads: true,
+        links: true,
+        metadata: true,
+        title: true,
+        body: true,
+        url: true,
+        subreddit: true,
+      };
+
+      window.chrome = {
+        tabs: {
+          query: async () => [SAMPLE_TAB],
+          sendMessage: async () => ({ ok: true, result: DATASET }),
+        },
+        storage: {
+          local: {
+            _d: { settings: DEFAULT_SETTINGS, history: [] },
+            get: async (k) => ({ ...window.chrome.storage.local._d }),
+            set: async (v) => Object.assign(window.chrome.storage.local._d, v),
+          },
+        },
+        scripting: { executeScript: async () => {} },
+        runtime: { onMessage: { addListener() {}, removeListener() {} } },
+      };
+
+      // --- Sample dataset (meta + comments) -------------------------------
+      const now = Date.now();
+      const mins = (m) => new Date(now - m * 60000).toISOString();
+      const hrs = (h) => new Date(now - h * 3600000).toISOString();
+
+      const DATASET = {
+        meta: {
+          subreddit: "AskReddit",
+          title: "What's a small habit that quietly improved your life?",
+        },
+        unloaded: 0,
+        scrapedAt: new Date(now).toISOString(),
+        comments: [
+          { depth: 0, author: "curious_otter", score: 4821, created_utc: hrs(7), is_submitter: false, body: "Drinking a full glass of water right when I wake up. Sounds dumb but I feel way less groggy and snack less in the morning." },
+          { depth: 1, author: "mossy_lane", score: 1190, created_utc: hrs(6), is_submitter: false, body: "Same. I keep the glass on my nightstand so I don't have to think about it." },
+          { depth: 2, author: "curious_otter", score: 540, created_utc: hrs(6), is_submitter: false, body: "The nightstand trick is the key. Removing the friction is everything." },
+          { depth: 1, author: "deleted_user_22", score: 88, created_utc: hrs(5), is_submitter: false, body: "Add a pinch of salt and lemon and it's even better for hydration." },
+          { depth: 0, author: "ledger_and_ink", score: 3204, created_utc: hrs(6), is_submitter: false, body: "Writing tomorrow's top 3 tasks the night before. I wake up already knowing what matters instead of doomscrolling." },
+          { depth: 1, author: "quiet_quokka", score: 612, created_utc: hrs(5), is_submitter: false, body: "This one changed my work life. Three, not ten. Ten is just a wish list." },
+          { depth: 0, author: "habit_threadOP", score: 2755, created_utc: hrs(7), is_submitter: true, body: "Mine was putting my phone across the room to charge. Falling asleep and waking up both got dramatically better." },
+          { depth: 1, author: "night_owl_dev", score: 430, created_utc: hrs(4), is_submitter: false, body: "Buying a cheap alarm clock so the phone has zero reason to be in the bedroom sealed the deal for me." },
+          { depth: 2, author: "habit_threadOP", score: 201, created_utc: hrs(4), is_submitter: true, body: "Exactly the upgrade I made too. Best $12 I've spent." },
+          { depth: 0, author: "fern_and_fog", score: 1888, created_utc: hrs(5), is_submitter: false, body: "Two-minute rule: if something takes under two minutes, I do it now. The pile of tiny chores basically disappeared." },
+          { depth: 1, author: "tidy_takahe", score: 305, created_utc: hrs(3), is_submitter: false, body: "Counterpoint: be careful, sometimes a hundred two-minute tasks eat an entire afternoon." },
+          { depth: 2, author: "fern_and_fog", score: 142, created_utc: hrs(3), is_submitter: false, body: "Fair! I cap it during focus blocks and only batch them after lunch." },
+          { depth: 0, author: "slow_sunday", score: 1043, created_utc: hrs(3), is_submitter: false, body: "A five-minute tidy before bed. Waking up to a clean space quietly resets my whole mood." },
+          { depth: 0, author: "marginal_gains", score: 769, created_utc: mins(95), is_submitter: false, body: "Taking the stairs by default. Not for fitness really, just to stop defaulting to the easy option in everything." },
+          { depth: 1, author: "step_by_step", score: 98, created_utc: mins(40), is_submitter: false, body: "Love this framing — it's less about the stairs and more about the identity." },
+        ],
+      };
+
+      // --- Trimmed copy of the real popup rendering logic -----------------
+      function relativeTime(iso) {
+        const t = new Date(iso).getTime();
+        const diff = Date.now() - t;
+        const m = Math.floor(diff / 60000);
+        if (m < 1) return "just now";
+        if (m < 60) return m + "m ago";
+        const h = Math.floor(m / 60);
+        if (h < 24) return h + "h ago";
+        const d = Math.floor(h / 24);
+        return d + "d ago";
+      }
+
+      function el(tag, className, text) {
+        const node = document.createElement(tag);
+        if (className) node.className = className;
+        if (text != null) node.textContent = text;
+        return node;
+      }
+
+      function buildComment(c) {
+        const div = el("div", "comment");
+        const indent = Math.min(c.depth, 8) * 14;
+        div.style.marginLeft = indent + "px";
+        div.style.borderLeftColor = c.depth > 0 ? "var(--border)" : "transparent";
+
+        const meta = el("div", "comment__meta");
+        const author = el(
+          "span",
+          "comment__author" + (c.is_submitter ? " op" : ""),
+          (c.author || "[deleted]") + (c.is_submitter ? " (OP)" : "")
+        );
+        const score = el("span", "comment__score", c.score == null ? "" : c.score + " pts");
+        const time = el("span", null, relativeTime(c.created_utc));
+        meta.append(author, score, time);
+
+        const body = el("div", "comment__body", c.body);
+        div.append(meta, body);
+        return div;
+      }
+
+      function render(data) {
+        const status = document.getElementById("status");
+        status.textContent = "r/" + data.meta.subreddit + " · " + data.meta.title;
+
+        const results = document.getElementById("results");
+        const frag = document.createDocumentFragment();
+        for (const c of data.comments) frag.appendChild(buildComment(c));
+        results.appendChild(frag);
+
+        const chip = document.getElementById("countChip");
+        chip.textContent = String(data.comments.length);
+      }
+
+      render(DATASET);
+    </script>
+  </body>
+</html>
