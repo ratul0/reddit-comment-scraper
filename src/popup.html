@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reddit Comment Scraper</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="brand">
+        <span class="dot"></span>
+        <h1>Comment Scraper</h1>
+      </div>
+      <span id="countChip" class="chip hidden">0</span>
+    </header>
+
+    <nav class="tabs" role="tablist">
+      <button id="tabScrape" class="tab tab--active" data-tab="scrape" role="tab">
+        Scrape
+      </button>
+      <button id="tabSettings" class="tab" data-tab="settings" role="tab">
+        Settings
+      </button>
+      <button id="tabHistory" class="tab" data-tab="history" role="tab">
+        History
+      </button>
+    </nav>
+
+    <section id="panelScrape" class="panel" data-panel="scrape">
+      <div id="status" class="status status--muted">Checking current tab…</div>
+
+      <button id="scrapeBtn" class="btn btn--primary" disabled>
+        Scrape Comments
+      </button>
+
+      <div id="progressWrap" class="progress hidden">
+        <div class="progress__bar">
+          <div id="progressFill" class="progress__fill"></div>
+        </div>
+        <div id="progressLabel" class="progress__label">Starting…</div>
+      </div>
+
+      <div id="notice" class="notice hidden"></div>
+
+      <div id="exportRow" class="export-row hidden">
+        <button id="csvBtn" class="btn btn--ghost">CSV</button>
+        <button id="jsonBtn" class="btn btn--ghost">JSON</button>
+        <button id="copyBtn" class="btn btn--ghost">Copy</button>
+      </div>
+
+      <div id="results" class="results" aria-live="polite"></div>
+    </section>
+
+    <section id="panelSettings" class="panel hidden" data-panel="settings">
+      <h2 class="panel__title">Include in export</h2>
+      <p class="panel__hint">
+        Choose which fields appear in CSV, JSON, and clipboard exports. The
+        results view always shows everything.
+      </p>
+      <div id="toggleGroup" class="toggles">
+        <button class="toggle" data-setting="scores">Scores</button>
+        <button class="toggle" data-setting="threads">Threads</button>
+        <button class="toggle" data-setting="links">Links</button>
+        <button class="toggle" data-setting="metadata">Metadata</button>
+        <button class="toggle" data-setting="title">Title</button>
+        <button class="toggle" data-setting="body">Body</button>
+        <button class="toggle" data-setting="url">URL</button>
+        <button class="toggle" data-setting="subreddit">Subreddit</button>
+      </div>
+    </section>
+
+    <section id="panelHistory" class="panel hidden" data-panel="history">
+      <div class="stats">
+        <div class="stat">
+          <span id="statScrapes" class="stat__value">0</span>
+          <span class="stat__label">Scrapes</span>
+        </div>
+        <div class="stat">
+          <span id="statComments" class="stat__value">0</span>
+          <span class="stat__label">Comments</span>
+        </div>
+        <button id="clearHistoryBtn" class="btn btn--ghost stats__clear">
+          Clear all
+        </button>
+      </div>
+      <div id="historyList" class="history"></div>
+    </section>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
