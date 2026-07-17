@@ -17,6 +17,7 @@ import {
 const els = {
   status: document.getElementById("status"),
   scrapeBtn: document.getElementById("scrapeBtn"),
+  bulkBtn: document.getElementById("bulkBtn"),
   progressWrap: document.getElementById("progressWrap"),
   progressFill: document.getElementById("progressFill"),
   progressLabel: document.getElementById("progressLabel"),
@@ -243,6 +244,11 @@ function flashBtn(btn, text) {
 }
 
 els.scrapeBtn.addEventListener("click", runScrape);
+
+els.bulkBtn.addEventListener("click", async () => {
+  await chrome.tabs.create({ url: chrome.runtime.getURL("src/batch.html") });
+  window.close();
+});
 
 els.csvBtn.addEventListener("click", () => {
   if (!dataset) return;

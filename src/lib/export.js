@@ -175,13 +175,19 @@ function filterComment(c, settings) {
   return out;
 }
 
+export function filterForExport(meta, comments, settings) {
+  return {
+    post: filterMeta(meta, settings),
+    comments: settings
+      ? comments.map((c) => filterComment(c, settings))
+      : comments,
+  };
+}
+
 export function toJSON(meta, comments, extra, settings) {
-  const post = filterMeta(meta, settings);
-  const list = settings
-    ? comments.map((c) => filterComment(c, settings))
-    : comments;
+  const filtered = filterForExport(meta, comments, settings);
   return JSON.stringify(
-    Object.assign({ post, comments: list }, extra || {}),
+    Object.assign(filtered, extra || {}),
     null,
     2
   );

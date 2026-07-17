@@ -34,6 +34,10 @@
         Scrape Comments
       </button>
 
+      <button id="bulkBtn" class="btn btn--secondary">
+        Bulk export open Reddit tabs
+      </button>
+
       <div id="progressWrap" class="progress hidden">
         <div class="progress__bar">
           <div id="progressFill" class="progress__fill"></div>
@@ -55,8 +59,8 @@
     <section id="panelSettings" class="panel hidden" data-panel="settings">
       <h2 class="panel__title">Include in export</h2>
       <p class="panel__hint">
-        Choose which fields appear in CSV, JSON, and clipboard exports. The
-        results view always shows everything.
+        Choose which fields appear in CSV, JSON, clipboard, and bulk JSON
+        exports. The results view always shows everything.
       </p>
       <div id="toggleGroup" class="toggles">
         <button class="toggle" data-setting="scores">Scores</button>

@@ -1,21 +1,22 @@
 # Privacy Policy — Reddit Comment Scraper
 
-**Last updated:** 2026-06-26
+**Last updated:** 2026-07-17
 
 ## Overview
 
 Reddit Comment Scraper is a Chrome extension with a single purpose: it scrapes
-the comment thread of the Reddit post you currently have open and lets you
-export it to **CSV**, **JSON**, or your **clipboard**. This policy explains
-exactly what the extension does and does not do with data.
+the comment threads of Reddit posts you choose and lets you export them to
+**CSV**, **JSON**, or your **clipboard**. It can scrape the current post or
+bulk-export eligible Reddit post tabs in the current Chrome window. This policy
+explains exactly what the extension does and does not do with data.
 
 ## What data is processed
 
-When you click **Scrape Comments** on an open Reddit post, the extension reads
-the post and its comment thread (post title, subreddit, author, score, comment
-count, and per-comment fields such as author, body, score, timestamp,
+When you start a single or bulk export, the extension reads each selected
+Reddit post and its comment thread (post title, subreddit, author, score,
+comment count, and per-comment fields such as author, body, score, timestamp,
 permalink, and nesting depth). This information is fetched directly from
-Reddit's own public `.json` endpoint for that post and is processed only to
+Reddit's own public `.json` endpoint for each post and is processed only to
 build the on-screen thread view and the exports you request.
 
 ## Local processing only
@@ -47,14 +48,13 @@ the extension or clearing its storage.
 
 The extension requests only the permissions it needs to function:
 
-- **activeTab** — to access the Reddit post in the tab you are actively viewing
-  when you trigger a scrape.
-- **scripting** — to inject the scraper into the current Reddit page so the
-  comment fetch runs same-origin in the page context.
+- **scripting** — to inject the scraper into eligible Reddit post tabs so the
+  comment fetch runs same-origin in each page context.
 - **storage** — to save your scrape history and export settings locally via
   `chrome.storage.local`.
-- **Host permission (`*://*.reddit.com/*`)** — to run only on Reddit pages,
-  which is the sole site this extension operates on.
+- **Host permission (`*://*.reddit.com/*`)** — to identify eligible Reddit post
+  tabs and run only on Reddit pages, which is the sole site this extension
+  operates on.
 
 ## Contact
 

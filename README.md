@@ -1,9 +1,8 @@
 # Reddit Comment Scraper
 
-A personal Manifest V3 Chrome extension. Open any Reddit post, click **Scrape
-Comments**, and it pulls the full comment thread (authors, timestamps, scores,
-nesting), shows live progress and a clean threaded view, then exports to
-**CSV**, **JSON**, or the **clipboard**.
+A personal Manifest V3 Chrome extension. Scrape one Reddit post or bulk-export
+all open Reddit post tabs. It pulls full comment threads (authors, timestamps,
+scores, nesting), shows live progress, and exports structured JSON or CSV.
 
 ## How it works
 
@@ -36,6 +35,7 @@ Export filenames: `reddit_<subreddit>_<postid>.csv` / `.json`.
 manifest.json          MV3 manifest
 src/content.js         injected scraper: fetch + parse + progress
 src/popup.html/css/js  popup UI, progress, results, export buttons
+src/batch.html/css/js  persistent bulk-tab scraper + batch JSON export
 src/lib/parse.js       flattenComments(), fetchMore() (injected, non-module)
 src/lib/export.js      toCSV(), toJSON(), download(), copyToClipboard() (module)
 src/lib/storage.js     scrape history + export settings via chrome.storage.local
@@ -58,6 +58,17 @@ scripts/gen_icons.js   regenerates the PNG icons
    **Scrape Comments** button.
 3. Click it. Watch the progress bar; results render as an indented thread.
 4. Use **CSV**, **JSON**, or **Copy** to export the in-memory dataset.
+
+### Bulk export
+
+1. Open the Reddit post tabs you want to collect in one Chrome window.
+2. Click the extension and choose **Bulk export open Reddit tabs**.
+3. The persistent bulk page deduplicates posts, processes two tabs at a time,
+   retries failures once, and downloads one batch JSON when complete.
+4. The batch includes per-thread datasets plus unique/duplicate counts and a
+   failure list. Tabs navigated to another post after discovery fail safely.
+5. Saved **Include in export** settings also filter every thread in the batch;
+   post IDs are always retained so batches remain deduplicatable and splittable.
 
 ## How to test
 
@@ -84,6 +95,7 @@ after loading unpacked:
 ```bash
 node --check src/content.js
 node --check src/popup.js
+node --check src/batch.js
 node --check src/lib/parse.js
 node --check src/lib/export.js
 node -e "JSON.parse(require('fs').readFileSync('manifest.json','utf8'))"
@@ -102,4 +114,5 @@ privacy policy.
   the popup).
 - The threaded view renders the first 1000 comments for performance; **all**
   comments are always included in exports.
-- Reddit only, current post only — no subreddit-wide crawling, storage, or auth.
+- Reddit posts only — bulk export scans eligible post tabs in the current Chrome
+  window; there is no subreddit-wide crawling or developer-operated auth.

@@ -122,6 +122,16 @@ body {
   border-color: var(--accent-hover);
 }
 
+.btn--secondary {
+  width: 100%;
+  margin-top: 8px;
+}
+
+.btn--secondary:hover {
+  border-color: var(--op);
+  color: var(--op);
+}
+
 .btn--ghost {
   flex: 1;
 }
