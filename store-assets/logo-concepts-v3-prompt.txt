@@ -1,0 +1,8 @@
+Built-in image_gen. Three new directions, comparison preview only.
+
+Use case: logo-brand
+Create a clean white landscape comparison sheet showing THREE genuinely different minimal logo concepts for Reddit Comment Scraper, a Chrome extension for collecting discussion comments. Three equal flat OrangeRed #FF4500 rounded-square tiles, one row, evenly spaced, white geometric symbols, generous padding. Numbers 1, 2, 3 below in small dark plain typography.
+1: Comment bookmark. A single bold white bookmark ribbon with a V-shaped notch at bottom; its top-right edge extends into a short conversation tail, creating an original unified bookmark/conversation silhouette. No inner text or lines.
+2: Conversation funnel. Two small white circles above a single bold white funnel silhouette that ends in a short rectangular stem. A minimal symbol for collecting comments. Clear balanced compact geometry. No arrow, no documents.
+3: A distinctive custom lowercase rc monogram, white, made with thick rounded geometric strokes. The r and c interlock into one compact fluent mark. Friendly and legible, no box around the letters within the orange tile.
+Prioritize elegance, striking silhouette and readability at 16 pixels. Truly flat graphics, solid orange and white only inside tiles. Plain opaque white surrounding canvas. No glow, shadows, gradients, textures or 3D. No reply trees, document stacks, four-square grids, download arrows, Reddit mascot or Reddit wordmark. These are original independent tool identities.

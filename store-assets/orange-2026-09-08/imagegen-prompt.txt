@@ -1,0 +1,3 @@
+Built-in image_gen edit of the submitted navy logo.
+
+Recolor the supplied finished square logo. Preserve exactly its white speech bubble silhouette, download arrow, horizontal download bar, sizes, positions, rounded edges and padding. Change ONLY the dark navy color to solid Reddit OrangeRed #FF4500, including the background, arrow and horizontal bar. Keep the speech bubble pure white. Flat solid opaque orange background extending to every edge and corner. No transparency, no glow, no shading, no gradient. One square production icon, no text or presentation board.

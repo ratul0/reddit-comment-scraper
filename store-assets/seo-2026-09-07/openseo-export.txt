@@ -1,0 +1,1119 @@
+root
+  container
+    container
+      anchor [ref=52, loc=href:/, url=https://app.openseo.so/]
+        text "OpenSEO"
+      container
+        button "Switch project" [ref=57, loc=css:button[aria-label="Switch project"]]
+          container
+            text "SellEazyy SEO"
+            text "selleazyy.com"
+          svg_root
+        anchor "Project settings" [ref=66, loc=css:a[aria-label="Project settings"], url=https://app.openseo.so/p/ef50ab11-7856-415f-8f24-60bf97329cbf/settings]
+          svg_root
+      tablist
+        tab [ref=72, loc=unstable]
+          container
+          svg_root
+          text "Browse"
+        tab [ref=80, loc=unstable]
+          container
+          svg_root
+          text "Chat"
+      container [ref=85, loc=unstable]
+        container
+          text "OVERVIEW"
+          anchor [ref=89, loc=href:/p/ef50ab11-7856-415f-8f24-60bf97329cbf, url=https://app.openseo.so/p/ef50ab11-7856-415f-8f24-60bf97329cbf]
+            svg_root
+            text "Dashboard"
+        container
+          text "RESEARCH"
+          anchor [ref=101, loc=href:/p/ef50ab11-7856-415f-8f24-60bf97329cbf/keywords, url=https://app.openseo.so/p/ef50ab11-7856-415f-8f24-60bf97329cbf/keywords]
+            container
+            svg_root
+            text "Keyword Research"
+          anchor [ref=107, loc=href:/p/ef50ab11-7856-415f-8f24-60bf97329cbf/domain, url=https://app.openseo.so/p/ef50ab11-7856-415f-8f24-60bf97329cbf/domain]
+            svg_root
+            text "Domain Overview"
+          anchor [ref=114, loc=href:/p/ef50ab11-7856-415f-8f24-60bf97329cbf/backlinks, url=https://app.openseo.so/p/ef50ab11-7856-415f-8f24-60bf97329cbf/backlinks]
+            svg_root
+            text "Backlinks"
+          anchor [ref=121, loc=href:/p/ef50ab11-7856-415f-8f24-60bf97329cbf/brand-lookup, url=https://app.openseo.so/p/ef50ab11-7856-415f-8f24-60bf97329cbf/brand-lookup]
+            svg_root
+            text "Brand Lookup"
+          anchor [ref=129, loc=href:/p/ef50ab11-7856-415f-8f24-60bf97329cbf/prompt-explorer, url=https://app.openseo.so/p/ef50ab11-7856-415f-8f24-60bf97329cbf/prompt-explorer]
+            svg_root
+            text "Prompt Explorer"
+        container
+          text "MY SITE"
+          anchor [ref=137, loc=href:/p/ef50ab11-7856-415f-8f24-60bf97329cbf/search-performance, url=https://app.openseo.so/p/ef50ab11-7856-415f-8f24-60bf97329cbf/search-performance]
+            svg_root
+            text "GSC Insights"
+          anchor [ref=145, loc=href:/p/ef50ab11-7856-415f-8f24-60bf97329cbf/rank-tracking, url=https://app.openseo.so/p/ef50ab11-7856-415f-8f24-60bf97329cbf/rank-tracking]
+            svg_root
+            text "Rank Tracking"
+          anchor [ref=151, loc=href:/p/ef50ab11-7856-415f-8f24-60bf97329cbf/saved, url=https://app.openseo.so/p/ef50ab11-7856-415f-8f24-60bf97329cbf/saved]
+            svg_root
+            text "Saved Keywords"
+          anchor [ref=156, loc=href:/p/ef50ab11-7856-415f-8f24-60bf97329cbf/audit, url=https://app.openseo.so/p/ef50ab11-7856-415f-8f24-60bf97329cbf/audit]
+            svg_root
+            text "Site Audit"
+        container
+          text "CONNECT"
+          anchor [ref=166, loc=href:/ai, url=https://app.openseo.so/ai]
+            svg_root
+            text "AI & MCP"
+      container
+        anchor [ref=177, loc=href:/support, url=https://app.openseo.so/support]
+          svg_root
+          text "Help & Community"
+        button "Open account menu" [ref=185, loc=css:button[aria-label="Open account menu"]]
+          svg_root
+          text "ratulcse27@gmail.com"
+    container [ref=45, loc=unstable]
+      container
+        heading
+          text "Keyword Research"
+        paragraph
+          text "Discover keyword ideas, search demand, and ranking opportunities."
+      container
+        form
+          container
+            svg_root
+            textbox [ref=210, loc=css:textarea[placeholder="Enter a keyword"]]
+              text "export reddit comments"
+          button [ref=230, loc=unstable]
+            text "United States"
+          combobox [ref=207, loc=unstable]
+            text "150 results"
+          combobox [ref=208, loc=unstable]
+            text "Auto"
+          button [ref=237, loc=unstable]
+            text "Search"
+        container
+          container
+            checkbox [ref=212, loc=unstable]
+            text "Clickstream-refined volumes"
+          container
+            text "Google reports one combined search volume for similar keywords (e.g. 'seo tool' and 'seo tools'). Turn this on to estimate each keyword's own volume. Costs 2x the credits."
+            svg_root
+      container
+        button [ref=345, loc=unstable]
+          svg_root
+          text "Recent searches"
+        tablist "Search tabs"
+          container
+            tab [ref=353, loc=unstable]
+              text "reddit comment scraper"
+            button "Close reddit comment scraper tab" [ref=359, loc=css:button[aria-label="Close reddit comment scraper tab"]]
+              svg_root
+          container
+            tab [ref=1023, loc=unstable]
+              text "export reddit comments"
+            button "Close export reddit comments tab" [ref=1026, loc=css:button[aria-label="Close export reddit comments tab"]]
+              svg_root
+      container
+        container
+          container
+            container
+              text "Export Reddit Comments"
+              text "0"
+            container
+            container
+              container
+                text "Vol"
+                text "20"
+              container
+                text "CPC"
+                text "-"
+              container
+                text "Comp"
+                text "0.02"
+              container "Informational search intent" [ref=1055, loc=unstable]
+                text "Info"
+          container
+            container
+              button [ref=1059, loc=unstable]
+                svg_root
+                text "Filters"
+              text "Showing 57 keywords"
+              button [ref=1074, loc=unstable]
+                svg_root
+                text "Export"
+                svg_root
+            table
+              table_row
+                table_cell
+                  checkbox "Select all rows" [ref=1088, loc=css:input[aria-label="Select all rows"]]
+                table_cell
+                  button [ref=1091, loc=unstable]
+                    text "Keyword"
+                table_cell
+                  button [ref=1094, loc=unstable]
+                    text "Volume"
+                    svg_root
+                table_cell
+                  button [ref=1099, loc=unstable]
+                    text "CPC"
+                table_cell
+                  button [ref=1102, loc=unstable]
+                    text "Comp."
+                table_cell
+                  button [ref=1105, loc=unstable]
+                    text "Score"
+                table_cell
+                  text "Intent"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=1111, loc=ambiguous]
+                table_cell
+                  text "Old Reddit"
+                table_cell
+                  text "90,500"
+                table_cell
+                  text "-"
+                table_cell
+                  text "0.00"
+                table_cell
+                  text "7"
+                table_cell
+                  container "Navigational search intent" [ref=1126, loc=unstable]
+                    text "Nav"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=1130, loc=ambiguous]
+                table_cell
+                  text "Ublock Origin Firefox"
+                table_cell
+                  text "33,100"
+                table_cell
+                  text "2.39"
+                table_cell
+                  text "0.00"
+                table_cell
+                  text "29"
+                table_cell
+                  container "Informational search intent" [ref=1145, loc=unstable]
+                    text "Info"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=1149, loc=ambiguous]
+                table_cell
+                  text "Old Reddit Login"
+                table_cell
+                  text "720"
+                table_cell
+                  text "-"
+                table_cell
+                  text "0.00"
+                table_cell
+                  text "16"
+                table_cell
+                  container "Navigational search intent" [ref=1164, loc=unstable]
+                    text "Nav"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=1168, loc=ambiguous]
+                table_cell
+                  text "Old Reddit Dark Mode"
+                table_cell
+                  text "720"
+                table_cell
+                  text "-"
+                table_cell
+                  text "0.00"
+                table_cell
+                  text "0"
+                table_cell
+                  container "Informational search intent" [ref=1183, loc=unstable]
+                    text "Info"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=1187, loc=ambiguous]
+                table_cell
+                  text "Old Reddit Mobile"
+                table_cell
+                  text "590"
+                table_cell
+                  text "-"
+                table_cell
+                  text "0.00"
+                table_cell
+                  text "0"
+                table_cell
+                  container "Navigational search intent" [ref=1201, loc=unstable]
+                    text "Nav"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=1205, loc=ambiguous]
+                table_cell
+                  text "Reddit Enhancement Suite Firefox"
+                table_cell
+                  text "590"
+                table_cell
+                  text "-"
+                table_cell
+                  text "0.00"
+                table_cell
+                  text "25"
+                table_cell
+                  container "Navigational search intent" [ref=1220, loc=unstable]
+                    text "Nav"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=1224, loc=ambiguous]
+                table_cell
+                  text "Old Reddit Link"
+                table_cell
+                  text "480"
+                table_cell
+                  text "-"
+                table_cell
+                  text "0.00"
+                table_cell
+                  text "17"
+                table_cell
+                  container "Navigational search intent" [ref=1239, loc=unstable]
+                    text "Nav"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=1243, loc=ambiguous]
+                table_cell
+                  text "Export Comments"
+                table_cell
+                  text "390"
+                table_cell
+                  text "9.56"
+                table_cell
+                  text "0.07"
+                table_cell
+                  text "7"
+                table_cell
+                  container "Informational search intent" [ref=1255, loc=unstable]
+                    text "Info"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=1259, loc=ambiguous]
+                table_cell
+                  text "Can T Delete Reddit Account"
+                table_cell
+                  text "260"
+                table_cell
+                  text "-"
+                table_cell
+                  text "0.00"
+                table_cell
+                  text "0"
+                table_cell
+                  container "Informational search intent" [ref=1271, loc=unstable]
+                    text "Info"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=1275, loc=ambiguous]
+                table_cell
+                  text "Old Reddit Logo"
+                table_cell
+                  text "210"
+                table_cell
+                  text "-"
+                table_cell
+                  text "0.00"
+                table_cell
+                  text "0"
+                table_cell
+                  container "Informational search intent" [ref=1287, loc=unstable]
+                    text "Info"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=1291, loc=ambiguous]
+                table_cell
+                  text "Res Firefox"
+                table_cell
+                  text "210"
+                table_cell
+                  text "-"
+                table_cell
+                  text "0.00"
+                table_cell
+                  text "67"
+                table_cell
+                  container "Informational search intent" [ref=1303, loc=unstable]
+                    text "Info"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=1307, loc=ambiguous]
+                table_cell
+                  text "How To Delete Reddit Account On Phone"
+                table_cell
+                  text "170"
+                table_cell
+                  text "-"
+                table_cell
+                  text "0.01"
+                table_cell
+                  text "2"
+                table_cell
+                  container "Informational search intent" [ref=1319, loc=unstable]
+                    text "Info"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=1323, loc=ambiguous]
+                table_cell
+                  text "Export Instagram Comments Free No Limit"
+                table_cell
+                  text "90"
+                table_cell
+                  text "3.38"
+                table_cell
+                  text "0.10"
+                table_cell
+                  text "6"
+                table_cell
+                  container "Transactional search intent" [ref=1335, loc=unstable]
+                    text "Trans"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=1339, loc=ambiguous]
+                table_cell
+                  text "Old Reddit Delete Account"
+                table_cell
+                  text "90"
+                table_cell
+                  text "-"
+                table_cell
+                  text "0.00"
+                table_cell
+                  text "6"
+                table_cell
+                  container "Navigational search intent" [ref=1351, loc=unstable]
+                    text "Nav"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=1355, loc=ambiguous]
+                table_cell
+                  text "Reddit Login With Google Chrome"
+                table_cell
+                  text "90"
+                table_cell
+                  text "-"
+                table_cell
+                  text "0.00"
+                table_cell
+                  text "11"
+                table_cell
+                  container "Navigational search intent" [ref=1367, loc=unstable]
+                    text "Nav"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=1371, loc=ambiguous]
+                table_cell
+                  text "Old Reddit Firefox"
+                table_cell
+                  text "70"
+                table_cell
+                  text "-"
+                table_cell
+                  text "0.00"
+                table_cell
+                  text "12"
+                table_cell
+                  container "Navigational search intent" [ref=1383, loc=unstable]
+                    text "Nav"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=1387, loc=ambiguous]
+                table_cell
+                  text "Ig Comment Export Tool"
+                table_cell
+                  text "50"
+                table_cell
+                  text "8.11"
+                table_cell
+                  text "0.10"
+                table_cell
+                  text "17"
+                table_cell
+                  container "Informational search intent" [ref=1399, loc=unstable]
+                    text "Info"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=1403, loc=ambiguous]
+                table_cell
+                  text "Export Comments From Instagram"
+                table_cell
+                  text "30"
+                table_cell
+                  text "6.15"
+                table_cell
+                  text "0.10"
+                table_cell
+                  text "0"
+                table_cell
+                  container "Informational search intent" [ref=1415, loc=unstable]
+                    text "Info"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=1419, loc=ambiguous]
+                table_cell
+                  text "Ig Comment Export Tool Chrome Extension"
+                table_cell
+                  text "30"
+                table_cell
+                  text "-"
+                table_cell
+                  text "0.00"
+                table_cell
+                  text "4"
+                table_cell
+                  container "Navigational search intent" [ref=1431, loc=unstable]
+                    text "Nav"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=1435, loc=ambiguous]
+                table_cell
+                  text "Instagram Comment Copy"
+                table_cell
+                  text "30"
+                table_cell
+                  text "1.39"
+                table_cell
+                  text "0.00"
+                table_cell
+                  text "0"
+                table_cell
+                  container "Informational search intent" [ref=1447, loc=unstable]
+                    text "Info"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=1451, loc=ambiguous]
+                table_cell
+                  text "Reddit Dark Mode Without Login"
+                table_cell
+                  text "30"
+                table_cell
+                  text "-"
+                table_cell
+                  text "0.00"
+                table_cell
+                  text "0"
+                table_cell
+                  container "Informational search intent" [ref=1463, loc=unstable]
+                    text "Info"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=1467, loc=ambiguous]
+                table_cell
+                  text "Export Reddit Comments"
+                table_cell
+                  text "20"
+                table_cell
+                  text "-"
+                table_cell
+                  text "0.02"
+                table_cell
+                  text "0"
+                table_cell
+                  container "Informational search intent" [ref=1479, loc=unstable]
+                    text "Info"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=1483, loc=ambiguous]
+                table_cell
+                  text "Reddit Page Downloader"
+                table_cell
+                  text "20"
+                table_cell
+                  text "-"
+                table_cell
+                  text "0.00"
+                table_cell
+                  text "—"
+                table_cell
+                  container "Transactional search intent" [ref=1495, loc=unstable]
+                    text "Trans"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=1499, loc=ambiguous]
+                table_cell
+                  text "Praw Documentation"
+                table_cell
+                  text "20"
+                table_cell
+                  text "-"
+                table_cell
+                  text "0.00"
+                table_cell
+                  text "9"
+                table_cell
+                  container "Informational search intent" [ref=1511, loc=unstable]
+                    text "Info"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=1515, loc=ambiguous]
+                table_cell
+                  text "Praw Github"
+                table_cell
+                  text "20"
+                table_cell
+                  text "-"
+                table_cell
+                  text "0.00"
+                table_cell
+                  text "16"
+                table_cell
+                  container "Navigational search intent" [ref=1527, loc=unstable]
+                    text "Nav"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=1531, loc=ambiguous]
+                table_cell
+                  text "Temporarily Deactivate Reddit Account"
+                table_cell
+                  text "20"
+                table_cell
+                  text "-"
+                table_cell
+                  text "0.00"
+                table_cell
+                  text "—"
+                table_cell
+                  container "Informational search intent" [ref=1543, loc=unstable]
+                    text "Info"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=1547, loc=ambiguous]
+                table_cell
+                  text "Praw Comments"
+                table_cell
+                  text "10"
+                table_cell
+                  text "-"
+                table_cell
+                  text "0.00"
+                table_cell
+                  text "22"
+                table_cell
+                  container "Informational search intent" [ref=1559, loc=unstable]
+                    text "Info"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=1563, loc=ambiguous]
+                table_cell
+                  text "Export Comments Extension"
+                table_cell
+                  text "10"
+                table_cell
+                  text "-"
+                table_cell
+                  text "0.00"
+                table_cell
+                  text "—"
+                table_cell
+                  container "Transactional search intent" [ref=1575, loc=unstable]
+                    text "Trans"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=1579, loc=ambiguous]
+                table_cell
+                  text "Export Comments Facebook"
+                table_cell
+                  text "10"
+                table_cell
+                  text "-"
+                table_cell
+                  text "0.12"
+                table_cell
+                  text "12"
+                table_cell
+                  container "Navigational search intent" [ref=1591, loc=unstable]
+                    text "Nav"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=1595, loc=ambiguous]
+                table_cell
+                  text "Export Comments From Instagram Free"
+                table_cell
+                  text "10"
+                table_cell
+                  text "-"
+                table_cell
+                  text "0.57"
+                table_cell
+                  text "19"
+                table_cell
+                  container "Transactional search intent" [ref=1607, loc=unstable]
+                    text "Trans"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=1611, loc=ambiguous]
+                table_cell
+                  text "Export Facebook Comments Free"
+                table_cell
+                  text "10"
+                table_cell
+                  text "-"
+                table_cell
+                  text "0.13"
+                table_cell
+                  text "—"
+                table_cell
+                  container "Informational search intent" [ref=1623, loc=unstable]
+                    text "Info"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=1627, loc=ambiguous]
+                table_cell
+                  text "Export Comments Free"
+                table_cell
+                  text "10"
+                table_cell
+                  text "15.94"
+                table_cell
+                  text "0.29"
+                table_cell
+                  text "—"
+                table_cell
+                  container "Informational search intent" [ref=1639, loc=unstable]
+                    text "Info"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=1643, loc=ambiguous]
+                table_cell
+                  text "Export Comments Tiktok"
+                table_cell
+                  text "10"
+                table_cell
+                  text "1.44"
+                table_cell
+                  text "0.04"
+                table_cell
+                  text "8"
+                table_cell
+                  container "Informational search intent" [ref=1655, loc=unstable]
+                    text "Info"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=1659, loc=ambiguous]
+                table_cell
+                  text "Praw Submission"
+                table_cell
+                  text "10"
+                table_cell
+                  text "-"
+                table_cell
+                  text "0.00"
+                table_cell
+                  text "0"
+                table_cell
+                  container "Informational search intent" [ref=1671, loc=unstable]
+                    text "Info"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=1675, loc=ambiguous]
+                table_cell
+                  text "How To Use Praw"
+                table_cell
+                  text "10"
+                table_cell
+                  text "-"
+                table_cell
+                  text "0.00"
+                table_cell
+                  text "—"
+                table_cell
+                  container "Informational search intent" [ref=1687, loc=unstable]
+                    text "Info"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=1691, loc=ambiguous]
+                table_cell
+                  text "Old Reddit Download"
+                table_cell
+                  text "10"
+                table_cell
+                  text "-"
+                table_cell
+                  text "0.00"
+                table_cell
+                  text "—"
+                table_cell
+                  container "Transactional search intent" [ref=1703, loc=unstable]
+                    text "Trans"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=1707, loc=ambiguous]
+                table_cell
+                  text "Download Instagram Comments Free"
+                table_cell
+                  text "10"
+                table_cell
+                  text "-"
+                table_cell
+                  text "0.02"
+                table_cell
+                  text "6"
+                table_cell
+                  container "Transactional search intent" [ref=1719, loc=unstable]
+                    text "Trans"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=1723, loc=ambiguous]
+                table_cell
+                  text "How To Export Instagram Comments For Giveaway"
+                table_cell
+                  text "10"
+                table_cell
+                  text "-"
+                table_cell
+                  text "0.20"
+                table_cell
+                  text "2"
+                table_cell
+                  container "Informational search intent" [ref=1735, loc=unstable]
+                    text "Info"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=1739, loc=ambiguous]
+                table_cell
+                  text "How To Copy Instagram Comments Android"
+                table_cell
+                  text "10"
+                table_cell
+                  text "-"
+                table_cell
+                  text "0.00"
+                table_cell
+                  text "0"
+                table_cell
+                  container "Informational search intent" [ref=1751, loc=unstable]
+                    text "Info"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=1755, loc=ambiguous]
+                table_cell
+                  text "Export Instagram Comments To Excel Free"
+                table_cell
+                  text "10"
+                table_cell
+                  text "1.12"
+                table_cell
+                  text "0.05"
+                table_cell
+                  text "49"
+                table_cell
+                  container "Informational search intent" [ref=1767, loc=unstable]
+                    text "Info"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=1771, loc=ambiguous]
+                table_cell
+                  text "Export Instagram Comments Free No Limit Reddit"
+                table_cell
+                  text "10"
+                table_cell
+                  text "-"
+                table_cell
+                  text "0.00"
+                table_cell
+                  text "—"
+                table_cell
+                  container "Informational search intent" [ref=1783, loc=unstable]
+                    text "Info"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=1787, loc=ambiguous]
+                table_cell
+                  text "Praw Comment"
+                table_cell
+                  text "10"
+                table_cell
+                  text "-"
+                table_cell
+                  text "0.00"
+                table_cell
+                  text "22"
+                table_cell
+                  container "Informational search intent" [ref=1799, loc=unstable]
+                    text "Info"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=1803, loc=ambiguous]
+                table_cell
+                  text "Does Praw Still Work"
+                table_cell
+                  text "10"
+                table_cell
+                  text "-"
+                table_cell
+                  text "0.00"
+                table_cell
+                  text "—"
+                table_cell
+                  container "Informational search intent" [ref=1815, loc=unstable]
+                    text "Info"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=1819, loc=ambiguous]
+                table_cell
+                  text "Praw Path Of Exile"
+                table_cell
+                  text "10"
+                table_cell
+                  text "-"
+                table_cell
+                  text "0.00"
+                table_cell
+                  text "—"
+                table_cell
+                  container "Informational search intent" [ref=1831, loc=unstable]
+                    text "Info"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=1835, loc=ambiguous]
+                table_cell
+                  text "Praw Pypi"
+                table_cell
+                  text "10"
+                table_cell
+                  text "-"
+                table_cell
+                  text "-"
+                table_cell
+                  text "—"
+                table_cell
+                  container "Informational search intent" [ref=1847, loc=unstable]
+                    text "Info"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=1851, loc=ambiguous]
+                table_cell
+                  text "Old Reddit Mobile Layout"
+                table_cell
+                  text "10"
+                table_cell
+                  text "-"
+                table_cell
+                  text "0.00"
+                table_cell
+                  text "—"
+                table_cell
+                  container "Navigational search intent" [ref=1863, loc=unstable]
+                    text "Nav"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=1867, loc=ambiguous]
+                table_cell
+                  text "Old Reddit Mobile App"
+                table_cell
+                  text "10"
+                table_cell
+                  text "-"
+                table_cell
+                  text "0.00"
+                table_cell
+                  text "—"
+                table_cell
+                  container "Navigational search intent" [ref=1879, loc=unstable]
+                    text "Nav"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=1883, loc=ambiguous]
+                table_cell
+                  text "Old Reddit Dark Mode Mobile"
+                table_cell
+                  text "10"
+                table_cell
+                  text "-"
+                table_cell
+                  text "0.00"
+                table_cell
+                  text "—"
+                table_cell
+                  container "Informational search intent" [ref=1895, loc=unstable]
+                    text "Info"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=1899, loc=ambiguous]
+                table_cell
+                  text "Old Reddit Dark Mode Firefox"
+                table_cell
+                  text "10"
+                table_cell
+                  text "-"
+                table_cell
+                  text "0.00"
+                table_cell
+                  text "—"
+                table_cell
+                  container "Informational search intent" [ref=1911, loc=unstable]
+                    text "Info"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=1915, loc=ambiguous]
+                table_cell
+                  text "Old Reddit Extension Chrome"
+                table_cell
+                  text "10"
+                table_cell
+                  text "-"
+                table_cell
+                  text "0.00"
+                table_cell
+                  text "13"
+                table_cell
+                  container "Informational search intent" [ref=1927, loc=unstable]
+                    text "Info"
+            text "1"
+            text "-"
+            text "50"
+            text "of"
+            text "57"
+            container
+              text "Rows per page"
+              combobox [ref=1018, loc=unstable]
+                text "50"
+            text "Page"
+            text "1"
+            text "of"
+            text "2"
+            button "Previous page" [ref=1941, loc=css:button[aria-label="Previous page"]]
+              svg_root
+            button "Next page" [ref=1943, loc=css:button[aria-label="Next page"]]
+              svg_root
+        container
+          container
+            heading
+              text "Search Trends"
+              text "Aug 2025 - Jul 2026"
+            container "Search trend chart"
+              application "Aug Sep Oct Nov Dec Jan Feb Mar Apr May Jun Jul 0 5 10 15 20" [ref=1954, loc=unstable]
+                text "Aug"
+                text "Sep"
+                text "Oct"
+                text "Nov"
+                text "Dec"
+                text "Jan"
+                text "Feb"
+                text "Mar"
+                text "Apr"
+                text "May"
+                text "Jun"
+                text "Jul"
+                text "0"
+                text "5"
+                text "10"
+                text "15"
+                text "20"
+          container
+            heading
+              svg_root
+              text "SERP Analysis"
+              container
+                text ":"
+                text "export reddit comments"
+            container
+              container
+                container
+                  text "20"
+                  text "organic results"
+                button [ref=2030, loc=unstable]
+                  svg_root
+                  text "Export to Sheets"
+              table
+                table_row
+                  table_cell
+                    text "#"
+                  table_cell
+                    text "Page"
+                table_row
+                  table_cell
+                    text "1"
+                  table_cell
+                    anchor [ref=2049, loc=unstable, url=https://www.reddit.com/r/DataHoarder/comments/1pqywm4/is_there_a_practical_way_to_export_entire_reddit/]
+                      text "Is there a practical way to export entire reddit threads?"
+                      svg_root
+                    text "www.reddit.com"
+                table_row
+                  table_cell
+                    text "2"
+                  table_cell
+                    anchor [ref=2057, loc=href:https://thunderbit.com/tool/reddit-post-comments-scraper, url=https://thunderbit.com/tool/reddit-post-comments-scraper]
+                      text "Free Reddit Post Comments Scraper Online"
+                      svg_root
+                    text "thunderbit.com"
+                table_row
+                  table_cell
+                    text "3"
+                  table_cell
+                    anchor [ref=2065, loc=href:https://exportcomments.com/export-reddit-comments, url=https://exportcomments.com/export-reddit-comments]
+                      text "Reddit Comments Exporter — Threads to Excel, CSV, JSON"
+                      svg_root
+                    text "exportcomments.com"
+                table_row
+                  table_cell
+                    text "4"
+                  table_cell
+                    anchor [ref=2073, loc=unstable, url=https://www.reddit.com/r/redditdev/comments/qxe4pp/is_there_a_way_to_get_the_comments_from_a_reddit/]
+                      text "Is there a way to get the comments from a Reddit post into ..."
+                      svg_root
+                    text "www.reddit.com"
+                table_row
+                  table_cell
+                    text "5"
+                  table_cell
+                    anchor [ref=2081, loc=unstable, url=https://chromewebstore.google.com/detail/reddit-comment-exporter/mhophmekcaellddobbhpnagdanpplghb?hl=en]
+                      text "Reddit Comment Exporter - Chrome Web Store"
+                      svg_root
+                    text "chromewebstore.google.com"
+                table_row
+                  table_cell
+                    text "6"
+                  table_cell
+                    anchor [ref=2089, loc=unstable, url=https://www.reddit.com/r/learnprogramming/comments/11fkexd/trying_to_extract_reddit_thread_contents_with/]
+                      text "Trying to extract reddit thread contents WITH COMMENTS"
+                      svg_root
+                    text "www.reddit.com"
+                table_row
+                  table_cell
+                    text "7"
+                  table_cell
+                    anchor [ref=2097, loc=href:https://zocialcomment.com/export/reddit, url=https://zocialcomment.com/export/reddit]
+                      text "Reddit Comment Exporter — Download Threads to CSV, ..."
+                      svg_root
+                    text "zocialcomment.com"
+                table_row
+                  table_cell
+                    text "8"
+                  table_cell
+                    anchor [ref=2105, loc=unstable, url=https://www.reddit.com/r/Save3rdPartyApps/comments/14faarh/is_there_a_way_to_export_my_reddit_comments_in_a/]
+                      text "Is there a way to export my reddit comments in a way that I ..."
+                      svg_root
+                    text "www.reddit.com"
+                table_row
+                  table_cell
+                    text "9"
+                  table_cell
+                    anchor [ref=2113, loc=unstable, url=https://www.reddit.com/r/redditdev/comments/1rdmhj7/best_way_to_export_all_posts_and_comments_from_a/]
+                      text "Best way to export all posts (and comments) from a ..."
+                      svg_root
+                    text "www.reddit.com"
+                table_row
+                  table_cell
+                    text "10"
+                  table_cell
+                    anchor [ref=2121, loc=href:https://reddinbox.com/free-tools/download-reddit-thread, url=https://reddinbox.com/free-tools/download-reddit-thread]
+                      text "Download any Reddit thread before it disappears."
+                      svg_root
+                    text "reddinbox.com"
+              text "Page"
+              text "1"
+              text "of"
+              text "2"
+              button [ref=2129, loc=unstable]
+                svg_root
+                text "Prev"
+              button [ref=2132, loc=unstable]
+                text "Next"
+                svg_root
+  container "Notifications alt+T" [ref=196, loc=unstable]
+  text "5"

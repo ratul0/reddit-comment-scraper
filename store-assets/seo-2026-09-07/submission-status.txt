@@ -1,0 +1,390 @@
+root
+  container [ref=2867, loc=unstable]
+  container
+    container
+      banner
+        container
+          button "Main menu" [ref=2161, loc=role:button[name="Main menu"]]
+            svg_root
+          anchor "Chrome Web Store Developer Dashboard" [ref=2166, loc=css:a[aria-label="Chrome Web Store Developer Dashboard"], url=https://chrome.google.com/webstore/devconsole/cc3138d1-199b-4589-8582-0c6afaa9ffdb]
+            image
+        container
+          table
+            table_row
+              table_cell
+                link [ref=2169, loc=unstable]
+                  text "Skip to main content"
+          table
+            table_row
+              table_cell
+                text "Publisher:"
+                listbox "Switch Publisher Account Menu"
+                  listboxoption [ref=2180, loc=unstable]
+                    text "ratulcse27@gmail.com"
+                  container
+        container
+          button "Google apps" [ref=2189, loc=css:a[aria-label="Google apps"], url=https://www.google.de/intl/en/about/products]
+            container
+            svg_root
+            container
+          button "Google Account: Md Yousuf Ali Khan (ratulcse27@gmail.com)" [ref=2197, loc=css:a[aria-label="Google Account: Md Yousuf Ali Khan  
+(ratulcse27@gmail.com)"], url=https://accounts.google.com/SignOutOptions?hl=en&continue=https://chrome.google.com/webstore/devconsole/cc3138d1-199b-4589-8582-0c6afaa9ffdb/boelpejhcjaadefljbmgecklannljajn/edit/package&ec=GBRA8gQ]
+            container
+            container
+              image
+              container
+            container
+      container
+    container [ref=2400, loc=unstable]
+      container
+        container "Primary menu"
+        container
+          container "Reddit Comment Scraper - CSV & JSON Export"
+            container
+              heading
+                anchor [ref=2419, loc=unstable, url=https://chromewebstore.google.com/detail/boelpejhcjaadefljbmgecklannljajn?authuser=0&hl=en]
+                  text "Reddit Comment Scraper - CSV & JSON Export"
+              container
+                container
+                  text "Status:"
+                  text "Pending review"
+                container
+                  text "ID:"
+                  text "boelpejhcjaadefljbmgecklannljajn"
+            container
+              button [ref=2429, loc=unstable]
+                text "Save draft"
+              container
+                button [ref=2437, loc=unstable]
+                  text "Submit for review"
+                button "View more menu options" [ref=2445, loc=css:button[aria-label="View more menu options"]]
+                  text "more_vert"
+          container
+            container "Item menu"
+              container "Build"
+                heading
+                  text "Build"
+                ordered_list
+                  list_item
+                    anchor [ref=2457, loc=unstable, url=https://chrome.google.com/webstore/devconsole/cc3138d1-199b-4589-8582-0c6afaa9ffdb/boelpejhcjaadefljbmgecklannljajn/edit/status]
+                      text "Status"
+                  list_item
+                    anchor [ref=2460, loc=unstable, url=https://chrome.google.com/webstore/devconsole/cc3138d1-199b-4589-8582-0c6afaa9ffdb/boelpejhcjaadefljbmgecklannljajn/edit/package]
+                      text "Package"
+                  list_item
+                    anchor [ref=2463, loc=unstable, url=https://chrome.google.com/webstore/devconsole/cc3138d1-199b-4589-8582-0c6afaa9ffdb/boelpejhcjaadefljbmgecklannljajn/edit/listing]
+                      text "Store listing"
+                  list_item
+                    anchor [ref=2466, loc=unstable, url=https://chrome.google.com/webstore/devconsole/cc3138d1-199b-4589-8582-0c6afaa9ffdb/boelpejhcjaadefljbmgecklannljajn/edit/privacy]
+                      text "Privacy"
+                  list_item
+                    anchor [ref=2469, loc=unstable, url=https://chrome.google.com/webstore/devconsole/cc3138d1-199b-4589-8582-0c6afaa9ffdb/boelpejhcjaadefljbmgecklannljajn/edit/distribution]
+                      text "Distribution"
+              container "Access"
+                heading
+                  text "Access"
+                ordered_list
+                  list_item
+                    anchor [ref=2476, loc=unstable, url=https://chrome.google.com/webstore/devconsole/cc3138d1-199b-4589-8582-0c6afaa9ffdb/boelpejhcjaadefljbmgecklannljajn/testcredentials]
+                      text "Test instructions"
+              container "Analytics"
+                heading
+                  text "Analytics"
+                ordered_list
+                  list_item
+                    anchor [ref=2483, loc=unstable, url=https://chrome.google.com/webstore/devconsole/cc3138d1-199b-4589-8582-0c6afaa9ffdb/boelpejhcjaadefljbmgecklannljajn/analytics/installs]
+                      text "Installs & uninstalls"
+                  list_item
+                    anchor [ref=2486, loc=unstable, url=https://chrome.google.com/webstore/devconsole/cc3138d1-199b-4589-8582-0c6afaa9ffdb/boelpejhcjaadefljbmgecklannljajn/analytics/impressions]
+                      text "Impressions"
+                  list_item
+                    anchor [ref=2489, loc=unstable, url=https://chrome.google.com/webstore/devconsole/cc3138d1-199b-4589-8582-0c6afaa9ffdb/boelpejhcjaadefljbmgecklannljajn/analytics/users]
+                      text "Users"
+                  list_item
+                    anchor [ref=2492, loc=unstable, url=https://chrome.google.com/webstore/devconsole/cc3138d1-199b-4589-8582-0c6afaa9ffdb/boelpejhcjaadefljbmgecklannljajn/ratings]
+                      text "Ratings"
+            container "Store listing"
+              heading
+                text "Store listing"
+              container "Product details"
+                container
+                  heading
+                    text "Product details"
+                  paragraph
+                    text "For all languages"
+                container
+                  paragraph
+                    text "Title from package"
+                  paragraph
+                    text "Reddit Comment Scraper - CSV & JSON Export"
+                  paragraph
+                    text "Summary from package"
+                  paragraph
+                    text "Export Reddit comments to CSV or JSON. Save a single thread or bulk-export open Reddit tabs for research, directly in your browser."
+                  container
+                    container
+                      container
+                        text "Description"
+                        text "*"
+                        container
+                          textbox "Description" [ref=2391, loc=css:textarea[aria-label="Description"]]
+                            text "Export Reddit comments to CSV or JSON for research, spreadsheets, and your own analysis. Reddit Comment Scraper is a Chrome extension that saves a single post's comments or bulk-exports open Reddit po..."
+                            text
+                            text
+                            text "Use this Reddit comment exporter to collect discussions for customer research, product feedback, content planning, or qualitative analysis. Keep comment text alongside authors, scores, timestamps, lin..."
+                            text
+                            text
+                            text "Export a single Reddit thread"
+                            text
+                            text
+                            text "1. Open a Reddit post and click the extension."
+                            text
+                            text "2. Select "Scrape Comments" and follow the progress."
+                            text
+                            text "3. Review the threaded comments, then download CSV or JSON, or copy the JSON to your clipboard."
+                            text
+                            text
+                            text "Import the CSV into Excel or Google Sheets to sort and filter comments. Use JSON when you need structured post and comment data for scripts or research tools. No coding or API key setup is required."
+                            text
+                            text
+                            text "Collect multiple posts with bulk export"
+                            text
+                            text
+                            text "Open the Reddit post tabs you want in one Chrome window, select "Bulk export open Reddit tabs," and start the export. The extension skips duplicate posts and downloads one combined JSON file with the ..."
+                            text
+                            text
+                            text "The bulk job runs in a separate extension tab, so you can close the popup while it works. Keep that tab and the source Reddit tabs open until it finishes."
+                            text
+                            text
+                            text "Choose the data you keep"
+                            text
+                            text
+                            text "Select the fields to include in your exports, such as comment text, post title, subreddit, scores, authors, timestamps, comment links, and reply nesting. Your settings apply to CSV, JSON, clipboard, a..."
+                            text
+                            text
+                            text "Local processing"
+                            text
+                            text
+                            text "The extension fetches discussions directly from Reddit and processes them in your browser. Scraped data is not sent to developer-controlled servers. History and export settings stay in Chrome's local ..."
+                            text
+                            text
+                            text "Scope and limits"
+                            text
+                            text
+                            text "Works with post pages on reddit.com and old.reddit.com. It collects the posts you open, rather than crawling entire subreddits. Deleted, removed, or inaccessible comments cannot be recovered. Very lar..."
+                            text
+                            text
+                            text "Reddit Comment Scraper is an independent tool and is not affiliated with or endorsed by Reddit."
+                            text
+                            text
+                          container
+                            text "2,483/16,000"
+                            text "2483 of 16000 characters entered"
+                            container
+                      paragraph
+                    text "Focus on explaining what the item does and why users should install it"
+                  container
+                    comboboxgrouping "Category Developer Tools" [ref=2578, loc=role:comboboxgrouping[name="Category Developer Tools"]]
+                      text "Category"
+                      text "*"
+                      text "​"
+                      text "Developer Tools"
+                      svg_root
+                      container
+                    container
+                  container
+                    comboboxgrouping "Language English" [ref=2582, loc=role:comboboxgrouping[name="Language English"]]
+                      text "Language"
+                      text "*"
+                      text "​"
+                      text "English"
+                      svg_root
+                      container
+                    container
+                      text "Specifying your item’s language will help users find it. If you support multiple languages, then you should internationalize your item."
+                      anchor "Learn more about how to internationalize your item" [ref=2587, loc=css:a[aria-label="Learn more about how to internationalize your item"], url=https://developer.chrome.com/webstore/i18n]
+                        text "Learn more"
+              container "Graphic assets"
+                heading
+                  text "Graphic assets"
+                container
+                  container
+                    container
+                      paragraph
+                        text "Store icon"
+                        text "*"
+                      container
+                        paragraph
+                          text "128x128 pixels"
+                        paragraph
+                          text "Please ensure icon follows"
+                          anchor [ref=2598, loc=href:https://developer.chrome.com/webstore/images#icons, url=https://developer.chrome.com/webstore/images#icons]
+                            text "image guidelines"
+                    container
+                      container
+                        button "Remove image Store icon" [ref=2600, loc=role:button[name="Remove image Store icon"]]
+                          svg_root
+                        image
+                      container
+                  container
+                    heading
+                      text "Global assets"
+                    container
+                      container
+                        container
+                          text "Global promo video"
+                          textbox "Global promo video" [ref=2392, loc=css:input[placeholder="Youtube URL"]]
+                            text "Youtube URL"
+                            container
+                        paragraph
+                          text "Enter a YouTube video URL. Example: https://www.youtube.com/watch?v=1234567890A"
+                      container
+                    container
+                      container
+                        paragraph
+                          text "Screenshots"
+                          text "*"
+                        container
+                          paragraph
+                            text "Up to a maximum of 5"
+                          paragraph
+                            text "1280x800 or 640x400"
+                          paragraph
+                            text "JPEG or 24-bit PNG (no alpha)"
+                          paragraph
+                            text "At least one is required "
+                      container
+                        container
+                          container
+                            button "Remove image Screenshot 1" [ref=2622, loc=role:button[name="Remove image Screenshot 1"]]
+                              svg_root
+                            image
+                          button "Screenshots Drop image here" [ref=2624, loc=role:button[name="Screenshots Drop image here"]]
+                            svg_root
+                            paragraph
+                              text "Drop image here"
+                        container
+                  paragraph
+                    text "Small promo tile"
+                  paragraph
+                    text "440x280 Canvas"
+                  paragraph
+                    text "JPEG or 24-bit PNG (no alpha)"
+                  button "Small promo tile Drop image here" [ref=2636, loc=role:button[name="Small promo tile Drop image here"]]
+                    svg_root
+                    paragraph
+                      text "Drop image here"
+                  paragraph
+                    text "Marquee promo tile"
+                  paragraph
+                    text "1400x560 Canvas"
+                  paragraph
+                    text "JPEG or 24-bit PNG (no alpha)"
+                  button "Marquee promo tile Drop image here" [ref=2648, loc=role:button[name="Marquee promo tile Drop image here"]]
+                    svg_root
+                    paragraph
+                      text "Drop image here"
+              container "Additional fields"
+                heading
+                  text "Additional fields"
+                comboboxgrouping "Official URL None" [ref=2657, loc=role:comboboxgrouping[name="Official URL None"]]
+                  text "Official URL"
+                  text "​"
+                  text "None"
+                  svg_root
+                text "Or"
+                anchor [ref=2662, loc=href:https://www.google.com/webmasters/tools, url=https://www.google.com/webmasters/tools]
+                  text "Add a new site"
+                text "If your item is associated with a website that you own, select that website from the list. You can register as the owner for a site using Google Search Console."
+                container
+                  container
+                    text "Homepage URL"
+                    textbox "Homepage URL" [ref=2393, loc=css:input[placeholder="Homepage URL"]]
+                      text "Homepage URL"
+                      container
+                  paragraph
+                    text "Link to website for your item"
+                  text "0/2,048"
+                  text "0 of 2048 characters entered"
+                container
+                  container
+                    text "Support URL"
+                    textbox "Support URL" [ref=2394, loc=css:input[placeholder="Support URL"]]
+                      text "Support URL"
+                      container
+                  paragraph
+                  text "0/2,048"
+                  text "0 of 2048 characters entered"
+                  text "Providing the URLs for description and support pages can improve your users’ experience and help make this item’s ratings and comments more meaningful."
+                  anchor "Learn more about support URLs" [ref=2685, loc=css:a[aria-label="Learn more about support URLs"], url=https://developer.chrome.com/docs/webstore/cws-dashboard-listing#support-url]
+                    text "Learn more"
+                container
+                  text "Mature content"
+                  switch "Mature content" [ref=2395, loc=css:button[aria-label="Mature content"]]
+                    svg_root
+                    svg_root
+                text "Examples of mature content include sexual and suggestive content, strong language, violence, or a focus on the consumption or sale of alcohol, tobacco, or drugs."
+                anchor "Learn more about item content ratings" [ref=2692, loc=css:a[aria-label="Learn more about item content ratings"], url=https://developer.chrome.com/webstore/rating]
+                  text "Learn more"
+              container "Additional metrics"
+                heading
+                  text "Additional metrics"
+                heading
+                  text "Google Analytics 4 (GA4)"
+                button [ref=2699, loc=unstable]
+                  container
+                  text "Opt in to Google Analytics"
+                text "Once opted in, all developers who have access to this item will be able to view additional metrics in Google Analytics."
+                anchor "Learn more about opting in to Google Analytics 4 for this item" [ref=2703, loc=css:a[aria-label="Learn more about opting in to Google Analytics 4 for this item"], url=https://developer.chrome.com/docs/webstore/google-analytics/]
+                  text "Learn more"
+              container "Item support"
+                heading
+                  text "Item support"
+                text "Visibility. "
+                anchor [ref=2709, loc=href:/webstore/devconsole/cc3138d1-199b-4589-8582-0c6afaa9ffdb/settings#item-support, url=https://chrome.google.com/webstore/devconsole/cc3138d1-199b-4589-8582-0c6afaa9ffdb/settings#item-support]
+                  text "Change visibility here"
+                text "Turn your item support on or off on your store listing."
+                anchor "Learn more about item support" [ref=2712, loc=css:a[aria-label="Learn more about item support"], url=https://developer.chrome.com/docs/webstore/support-users]
+                  text "Learn more"
+      container
+        heading
+          text "Useful Resources"
+        ordered_list "Useful Resources"
+          list_item
+            anchor [ref=2719, loc=href:https://developer.chrome.com/webstore?hl=en, url=https://developer.chrome.com/webstore?hl=en]
+              text "Developer Guide"
+        heading
+          text "Need Help?"
+        ordered_list "Need Help?"
+          list_item
+            anchor [ref=2725, loc=href:https://support.google.com/chrome_webstore?p=contact&hl=en, url=https://support.google.com/chrome_webstore?p=contact&hl=en]
+              text "Contact Us"
+          list_item
+            anchor [ref=2728, loc=unstable, url=https://chrome.google.com/webstore/devconsole/cc3138d1-199b-4589-8582-0c6afaa9ffdb/boelpejhcjaadefljbmgecklannljajn/edit]
+              text "Give Feedback"
+        text "© 2026 Google"
+        text "-"
+        anchor [ref=2732, loc=href:https://developer.chrome.com/webstore/terms?hl=en, url=https://developer.chrome.com/webstore/terms?hl=en]
+          text "Developer Agreement"
+        text "-"
+        anchor [ref=2735, loc=href:https://www.google.com/intl/en/privacy.html, url=https://www.google.com/intl/en/privacy.html]
+          text "Google Privacy Policy"
+    container
+      container [ref=2869, loc=unstable]
+      alertdialog "Your extension was submitted for review" [ref=2870, loc=role:alertdialog[name="Your extension was submitted for review"]]
+        heading
+          text "Your extension was submitted for review"
+        container
+          paragraph
+            text "You may check the status on the developer dashboard home page."
+          paragraph
+            text "Items staged to be published later will expire 30 days after they have passed review."
+        button [ref=2866, loc=unstable]
+          container
+          container
+          text "OK"
+      container
+      container [ref=2883, loc=unstable]
+  text "Store Listing"
+  text "Item submitted."
+  container [ref=2885, loc=unstable]

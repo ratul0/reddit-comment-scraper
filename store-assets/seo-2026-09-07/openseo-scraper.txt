@@ -1,0 +1,553 @@
+root
+  container
+    container
+      anchor [ref=52, loc=href:/, url=https://app.openseo.so/]
+        text "OpenSEO"
+      container
+        button "Switch project" [ref=57, loc=css:button[aria-label="Switch project"]]
+          container
+            text "SellEazyy SEO"
+            text "selleazyy.com"
+          svg_root
+        anchor "Project settings" [ref=66, loc=css:a[aria-label="Project settings"], url=https://app.openseo.so/p/ef50ab11-7856-415f-8f24-60bf97329cbf/settings]
+          svg_root
+      tablist
+        tab [ref=72, loc=unstable]
+          container
+          svg_root
+          text "Browse"
+        tab [ref=80, loc=unstable]
+          container
+          svg_root
+          text "Chat"
+      container [ref=85, loc=unstable]
+        container
+          text "OVERVIEW"
+          anchor [ref=89, loc=href:/p/ef50ab11-7856-415f-8f24-60bf97329cbf, url=https://app.openseo.so/p/ef50ab11-7856-415f-8f24-60bf97329cbf]
+            svg_root
+            text "Dashboard"
+        container
+          text "RESEARCH"
+          anchor [ref=101, loc=href:/p/ef50ab11-7856-415f-8f24-60bf97329cbf/keywords, url=https://app.openseo.so/p/ef50ab11-7856-415f-8f24-60bf97329cbf/keywords]
+            container
+            svg_root
+            text "Keyword Research"
+          anchor [ref=107, loc=href:/p/ef50ab11-7856-415f-8f24-60bf97329cbf/domain, url=https://app.openseo.so/p/ef50ab11-7856-415f-8f24-60bf97329cbf/domain]
+            svg_root
+            text "Domain Overview"
+          anchor [ref=114, loc=href:/p/ef50ab11-7856-415f-8f24-60bf97329cbf/backlinks, url=https://app.openseo.so/p/ef50ab11-7856-415f-8f24-60bf97329cbf/backlinks]
+            svg_root
+            text "Backlinks"
+          anchor [ref=121, loc=href:/p/ef50ab11-7856-415f-8f24-60bf97329cbf/brand-lookup, url=https://app.openseo.so/p/ef50ab11-7856-415f-8f24-60bf97329cbf/brand-lookup]
+            svg_root
+            text "Brand Lookup"
+          anchor [ref=129, loc=href:/p/ef50ab11-7856-415f-8f24-60bf97329cbf/prompt-explorer, url=https://app.openseo.so/p/ef50ab11-7856-415f-8f24-60bf97329cbf/prompt-explorer]
+            svg_root
+            text "Prompt Explorer"
+        container
+          text "MY SITE"
+          anchor [ref=137, loc=href:/p/ef50ab11-7856-415f-8f24-60bf97329cbf/search-performance, url=https://app.openseo.so/p/ef50ab11-7856-415f-8f24-60bf97329cbf/search-performance]
+            svg_root
+            text "GSC Insights"
+          anchor [ref=145, loc=href:/p/ef50ab11-7856-415f-8f24-60bf97329cbf/rank-tracking, url=https://app.openseo.so/p/ef50ab11-7856-415f-8f24-60bf97329cbf/rank-tracking]
+            svg_root
+            text "Rank Tracking"
+          anchor [ref=151, loc=href:/p/ef50ab11-7856-415f-8f24-60bf97329cbf/saved, url=https://app.openseo.so/p/ef50ab11-7856-415f-8f24-60bf97329cbf/saved]
+            svg_root
+            text "Saved Keywords"
+          anchor [ref=156, loc=href:/p/ef50ab11-7856-415f-8f24-60bf97329cbf/audit, url=https://app.openseo.so/p/ef50ab11-7856-415f-8f24-60bf97329cbf/audit]
+            svg_root
+            text "Site Audit"
+        container
+          text "CONNECT"
+          anchor [ref=166, loc=href:/ai, url=https://app.openseo.so/ai]
+            svg_root
+            text "AI & MCP"
+      container
+        anchor [ref=177, loc=href:/support, url=https://app.openseo.so/support]
+          svg_root
+          text "Help & Community"
+        button "Open account menu" [ref=185, loc=css:button[aria-label="Open account menu"]]
+          svg_root
+          text "ratulcse27@gmail.com"
+    container [ref=45, loc=unstable]
+      container
+        heading
+          text "Keyword Research"
+        paragraph
+          text "Discover keyword ideas, search demand, and ranking opportunities."
+      container
+        form
+          container
+            svg_root
+            textbox [ref=210, loc=css:textarea[placeholder="Enter a keyword"]]
+              text "reddit comment scraper"
+          button [ref=230, loc=unstable]
+            text "United States"
+          combobox [ref=207, loc=unstable]
+            text "150 results"
+          combobox [ref=208, loc=unstable]
+            text "Auto"
+          button [ref=237, loc=unstable]
+            text "Search"
+        container
+          container
+            checkbox [ref=212, loc=unstable]
+            text "Clickstream-refined volumes"
+          container
+            text "Google reports one combined search volume for similar keywords (e.g. 'seo tool' and 'seo tools'). Turn this on to estimate each keyword's own volume. Costs 2x the credits."
+            svg_root
+      container
+        button [ref=345, loc=unstable]
+          svg_root
+          text "Recent searches"
+        tablist "Search tabs"
+          tab [ref=353, loc=unstable]
+            text "reddit comment scraper"
+          button "Close reddit comment scraper tab" [ref=359, loc=css:button[aria-label="Close reddit comment scraper tab"]]
+            svg_root
+      container
+        container
+          container
+            container
+              text "Reddit Comment Scraper"
+              text "2"
+            container
+            container
+              container
+                text "Vol"
+                text "90"
+              container
+                text "CPC"
+                text "$1.38"
+              container
+                text "Comp"
+                text "0.23"
+              container "Informational search intent" [ref=410, loc=unstable]
+                text "Info"
+          container
+            container
+              button [ref=414, loc=unstable]
+                svg_root
+                text "Filters"
+              text "Showing 15 keywords"
+              button [ref=429, loc=unstable]
+                svg_root
+                text "Export"
+                svg_root
+            table
+              table_row
+                table_cell
+                  checkbox "Select all rows" [ref=443, loc=css:input[aria-label="Select all rows"]]
+                table_cell
+                  button [ref=446, loc=unstable]
+                    text "Keyword"
+                table_cell
+                  button [ref=449, loc=unstable]
+                    text "Volume"
+                    svg_root
+                table_cell
+                  button [ref=454, loc=unstable]
+                    text "CPC"
+                table_cell
+                  button [ref=457, loc=unstable]
+                    text "Comp."
+                table_cell
+                  button [ref=460, loc=unstable]
+                    text "Score"
+                table_cell
+                  text "Intent"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=466, loc=ambiguous]
+                table_cell
+                  text "Reddit Api"
+                table_cell
+                  text "5,400"
+                table_cell
+                  text "4.85"
+                table_cell
+                  text "0.04"
+                table_cell
+                  text "18"
+                table_cell
+                  container "Informational search intent" [ref=481, loc=unstable]
+                    text "Info"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=485, loc=ambiguous]
+                table_cell
+                  text "Apify-Reddit Scraper"
+                table_cell
+                  text "260"
+                table_cell
+                  text "4.27"
+                table_cell
+                  text "0.12"
+                table_cell
+                  text "0"
+                table_cell
+                  container "Navigational search intent" [ref=500, loc=unstable]
+                    text "Nav"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=504, loc=ambiguous]
+                table_cell
+                  text "Reddit Comment Scraper"
+                table_cell
+                  text "90"
+                table_cell
+                  text "1.38"
+                table_cell
+                  text "0.23"
+                table_cell
+                  text "2"
+                table_cell
+                  container "Informational search intent" [ref=519, loc=unstable]
+                    text "Info"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=523, loc=ambiguous]
+                table_cell
+                  text "Reddit Comment Exporter"
+                table_cell
+                  text "70"
+                table_cell
+                  text "4.08"
+                table_cell
+                  text "0.05"
+                table_cell
+                  text "0"
+                table_cell
+                  container "Informational search intent" [ref=538, loc=unstable]
+                    text "Info"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=542, loc=ambiguous]
+                table_cell
+                  text "Reddit Scraper Github"
+                table_cell
+                  text "50"
+                table_cell
+                  text "2.91"
+                table_cell
+                  text "0.07"
+                table_cell
+                  text "14"
+                table_cell
+                  container "Informational search intent" [ref=556, loc=unstable]
+                    text "Info"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=560, loc=ambiguous]
+                table_cell
+                  text "Reddit Comment Scraper Chrome Extension"
+                table_cell
+                  text "30"
+                table_cell
+                  text "-"
+                table_cell
+                  text "0.03"
+                table_cell
+                  text "—"
+                table_cell
+                  container "Informational search intent" [ref=575, loc=unstable]
+                    text "Info"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=579, loc=ambiguous]
+                table_cell
+                  text "Reddit Scraper Api"
+                table_cell
+                  text "30"
+                table_cell
+                  text "20.71"
+                table_cell
+                  text "0.34"
+                table_cell
+                  text "4"
+                table_cell
+                  container "Informational search intent" [ref=594, loc=unstable]
+                    text "Info"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=598, loc=ambiguous]
+                table_cell
+                  text "Reddit Comment Scraper Extension"
+                table_cell
+                  text "10"
+                table_cell
+                  text "-"
+                table_cell
+                  text "0.07"
+                table_cell
+                  text "—"
+                table_cell
+                  container "Informational search intent" [ref=610, loc=unstable]
+                    text "Info"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=614, loc=ambiguous]
+                table_cell
+                  text "Reddit Scraper Free"
+                table_cell
+                  text "10"
+                table_cell
+                  text "4.34"
+                table_cell
+                  text "0.29"
+                table_cell
+                  text "—"
+                table_cell
+                  container "Informational search intent" [ref=626, loc=unstable]
+                    text "Info"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=630, loc=ambiguous]
+                table_cell
+                  text "Export Reddit Post And Comments"
+                table_cell
+                  text "10"
+                table_cell
+                  text "-"
+                table_cell
+                  text "0.07"
+                table_cell
+                  text "—"
+                table_cell
+                  container "Transactional search intent" [ref=642, loc=unstable]
+                    text "Trans"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=646, loc=ambiguous]
+                table_cell
+                  text "Reddit Exporter"
+                table_cell
+                  text "10"
+                table_cell
+                  text "-"
+                table_cell
+                  text "0.02"
+                table_cell
+                  text "—"
+                table_cell
+                  container "Navigational search intent" [ref=658, loc=unstable]
+                    text "Nav"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=662, loc=ambiguous]
+                table_cell
+                  text "Reddit Scraper Extension"
+                table_cell
+                  text "10"
+                table_cell
+                  text "4.41"
+                table_cell
+                  text "0.36"
+                table_cell
+                  text "—"
+                table_cell
+                  container "Navigational search intent" [ref=674, loc=unstable]
+                    text "Nav"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=678, loc=ambiguous]
+                table_cell
+                  text "Reddit Scraper Python Github"
+                table_cell
+                  text "10"
+                table_cell
+                  text "-"
+                table_cell
+                  text "-"
+                table_cell
+                  text "—"
+                table_cell
+                  container "Informational search intent" [ref=690, loc=unstable]
+                    text "Info"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=694, loc=ambiguous]
+                table_cell
+                  text "Reddit Scraper Apify"
+                table_cell
+                  text "10"
+                table_cell
+                  text "1.22"
+                table_cell
+                  text "0.19"
+                table_cell
+                  text "0"
+                table_cell
+                  container "Navigational search intent" [ref=706, loc=unstable]
+                    text "Nav"
+              table_row
+                table_cell
+                  checkbox "Select row" [ref=710, loc=ambiguous]
+                table_cell
+                  text "Best Reddit Scraper"
+                table_cell
+                  text "10"
+                table_cell
+                  text "8.34"
+                table_cell
+                  text "0.39"
+                table_cell
+                  text "—"
+                table_cell
+                  container "Informational search intent" [ref=722, loc=unstable]
+                    text "Info"
+            text "1"
+            text "-"
+            text "15"
+            text "of"
+            text "15"
+            container
+              text "Rows per page"
+              combobox [ref=381, loc=unstable]
+                text "50"
+            text "Page"
+            text "1"
+            text "of"
+            text "1"
+            button "Previous page" [ref=736, loc=css:button[aria-label="Previous page"]]
+              svg_root
+            button "Next page" [ref=738, loc=css:button[aria-label="Next page"]]
+              svg_root
+        container
+          container
+            heading
+              text "Search Trends"
+              text "Aug 2025 - Jul 2026"
+            container "Search trend chart"
+              application "Aug Sep Oct Nov Dec Jan Feb Mar Apr May Jun Jul 0 45 90 135 180" [ref=749, loc=unstable]
+                text "Aug"
+                text "Sep"
+                text "Oct"
+                text "Nov"
+                text "Dec"
+                text "Jan"
+                text "Feb"
+                text "Mar"
+                text "Apr"
+                text "May"
+                text "Jun"
+                text "Jul"
+                text "0"
+                text "45"
+                text "90"
+                text "135"
+                text "180"
+          container
+            heading
+              svg_root
+              text "SERP Analysis"
+              container
+                text ":"
+                text "reddit comment scraper"
+            container
+              container
+                container
+                  text "19"
+                  text "organic results"
+                button [ref=825, loc=unstable]
+                  svg_root
+                  text "Export to Sheets"
+              table
+                table_row
+                  table_cell
+                    text "#"
+                  table_cell
+                    text "Page"
+                table_row
+                  table_cell
+                    text "1"
+                  table_cell
+                    anchor [ref=844, loc=unstable, url=https://chromewebstore.google.com/detail/reddit-comment-scraper/ahjjidbbielmekkaklabocljkljbmnlm?hl=en-US]
+                      text "Reddit Comment Scraper - Chrome Web Store"
+                      svg_root
+                    text "chromewebstore.google.com"
+                table_row
+                  table_cell
+                    text "2"
+                  table_cell
+                    anchor [ref=852, loc=href:https://www.redditcommentscraper.com/, url=https://www.redditcommentscraper.com/]
+                      text "Reddit Comment Scraper: Free Chrome Extension for CSV ..."
+                      svg_root
+                    text "www.redditcommentscraper.com"
+                table_row
+                  table_cell
+                    text "3"
+                  table_cell
+                    anchor [ref=860, loc=href:https://www.reddit.com/r/webscraping/comments/1kjwz0c/opensource_reddit_scraper/, url=https://www.reddit.com/r/webscraping/comments/1kjwz0c/opensource_reddit_scraper/]
+                      text "Open-source Reddit scraper : r/webscraping"
+                      svg_root
+                    text "www.reddit.com"
+                table_row
+                  table_cell
+                    text "4"
+                  table_cell
+                    anchor [ref=868, loc=href:https://thunderbit.com/tool/reddit-post-comments-scraper, url=https://thunderbit.com/tool/reddit-post-comments-scraper]
+                      text "Free Reddit Post Comments Scraper Online"
+                      svg_root
+                    text "thunderbit.com"
+                table_row
+                  table_cell
+                    text "5"
+                  table_cell
+                    anchor [ref=876, loc=href:https://www.youtube.com/watch?v=JBomW0_WOdQ, url=https://www.youtube.com/watch?v=JBomW0_WOdQ]
+                      text "Scrape Reddit Without Coding — Try These Methods"
+                      svg_root
+                    text "www.youtube.com"
+                table_row
+                  table_cell
+                    text "6"
+                  table_cell
+                    anchor [ref=884, loc=unstable, url=https://www.reddit.com/r/chrome_extensions/comments/1pljuwh/launched_a_reddit_comment_scraper_one_year_ago/]
+                      text "Launched a Reddit comment scraper one year ago → first ..."
+                      svg_root
+                    text "www.reddit.com"
+                table_row
+                  table_cell
+                    text "7"
+                  table_cell
+                    anchor [ref=892, loc=href:https://apify.com/trudax/reddit-scraper, url=https://apify.com/trudax/reddit-scraper]
+                      text "Reddit Scraper [DEPRECATED]"
+                      svg_root
+                    text "apify.com"
+                table_row
+                  table_cell
+                    text "8"
+                  table_cell
+                    anchor [ref=900, loc=href:https://www.browse.ai/t/extract-comments-from-reddit-search-results, url=https://www.browse.ai/t/extract-comments-from-reddit-search-results]
+                      text "Reddit scraper for search result comments and discussions"
+                      svg_root
+                    text "www.browse.ai"
+                table_row
+                  table_cell
+                    text "9"
+                  table_cell
+                    anchor [ref=908, loc=href:https://www.lection.app/tools/reddit-comments-scraper, url=https://www.lection.app/tools/reddit-comments-scraper]
+                      text "Free Reddit Comments Scraper & Exporter"
+                      svg_root
+                    text "www.lection.app"
+                table_row
+                  table_cell
+                    text "10"
+                  table_cell
+                    anchor [ref=916, loc=href:https://scrape.do/blog/reddit-scraping/, url=https://scrape.do/blog/reddit-scraping/]
+                      text "Reddit Scraping with Python: Posts, Comments, and ..."
+                      svg_root
+                    text "scrape.do"
+              text "Page"
+              text "1"
+              text "of"
+              text "2"
+              button [ref=924, loc=unstable]
+                svg_root
+                text "Prev"
+              button [ref=927, loc=unstable]
+                text "Next"
+                svg_root
+  container "Notifications alt+T" [ref=196, loc=unstable]
+  text "0"

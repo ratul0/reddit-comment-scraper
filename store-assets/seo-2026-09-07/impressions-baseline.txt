@@ -1,0 +1,314 @@
+root
+  container
+    banner
+      container
+        button "Main menu" [ref=22, loc=role:button[name="Main menu"]]
+          svg_root
+        anchor "Chrome Web Store Developer Dashboard" [ref=27, loc=css:a[aria-label="Chrome Web Store Developer Dashboard"], url=https://chrome.google.com/webstore/devconsole/cc3138d1-199b-4589-8582-0c6afaa9ffdb]
+          image
+      container
+        table
+          table_row
+            table_cell
+              link [ref=30, loc=unstable]
+                text "Skip to main content"
+        table
+          table_row
+            table_cell
+              text "Publisher:"
+              listbox "Switch Publisher Account Menu"
+                listboxoption [ref=41, loc=unstable]
+                  text "ratulcse27@gmail.com"
+                container
+      container
+        button "Google apps" [ref=50, loc=css:a[aria-label="Google apps"], url=https://www.google.de/intl/en/about/products]
+          container
+          svg_root
+          container
+        button "Google Account: Md Yousuf Ali Khan (ratulcse27@gmail.com)" [ref=58, loc=css:a[aria-label="Google Account: Md Yousuf Ali Khan  
+(ratulcse27@gmail.com)"], url=https://accounts.google.com/SignOutOptions?hl=en&continue=https://chrome.google.com/webstore/devconsole/cc3138d1-199b-4589-8582-0c6afaa9ffdb/boelpejhcjaadefljbmgecklannljajn/analytics/impressions&ec=GBRA8gQ]
+          container
+          container
+            image
+            container
+          container
+    container
+  container [ref=65, loc=unstable]
+    container
+      container "Primary menu"
+      container
+        container "Reddit Comment Scraper - CSV & JSON Export"
+          heading
+            anchor [ref=83, loc=unstable, url=https://chromewebstore.google.com/detail/boelpejhcjaadefljbmgecklannljajn?authuser=0&hl=en]
+              text "Reddit Comment Scraper - CSV & JSON Export"
+          container
+            text "Status: Published - public"
+            text "ID: boelpejhcjaadefljbmgecklannljajn"
+        container
+          container "Item menu"
+            container "Build"
+              heading
+                text "Build"
+              ordered_list
+                list_item
+                  anchor [ref=99, loc=unstable, url=https://chrome.google.com/webstore/devconsole/cc3138d1-199b-4589-8582-0c6afaa9ffdb/boelpejhcjaadefljbmgecklannljajn/edit/status]
+                    text "Status"
+                list_item
+                  anchor [ref=102, loc=unstable, url=https://chrome.google.com/webstore/devconsole/cc3138d1-199b-4589-8582-0c6afaa9ffdb/boelpejhcjaadefljbmgecklannljajn/edit/package]
+                    text "Package"
+                list_item
+                  anchor [ref=105, loc=unstable, url=https://chrome.google.com/webstore/devconsole/cc3138d1-199b-4589-8582-0c6afaa9ffdb/boelpejhcjaadefljbmgecklannljajn/edit/listing]
+                    text "Store listing"
+                list_item
+                  anchor [ref=108, loc=unstable, url=https://chrome.google.com/webstore/devconsole/cc3138d1-199b-4589-8582-0c6afaa9ffdb/boelpejhcjaadefljbmgecklannljajn/edit/privacy]
+                    text "Privacy"
+                list_item
+                  anchor [ref=111, loc=unstable, url=https://chrome.google.com/webstore/devconsole/cc3138d1-199b-4589-8582-0c6afaa9ffdb/boelpejhcjaadefljbmgecklannljajn/edit/distribution]
+                    text "Distribution"
+            container "Access"
+              heading
+                text "Access"
+              ordered_list
+                list_item
+                  anchor [ref=118, loc=unstable, url=https://chrome.google.com/webstore/devconsole/cc3138d1-199b-4589-8582-0c6afaa9ffdb/boelpejhcjaadefljbmgecklannljajn/testcredentials]
+                    text "Test instructions"
+            container "Analytics"
+              heading
+                text "Analytics"
+              ordered_list
+                list_item
+                  anchor [ref=125, loc=unstable, url=https://chrome.google.com/webstore/devconsole/cc3138d1-199b-4589-8582-0c6afaa9ffdb/boelpejhcjaadefljbmgecklannljajn/analytics/installs]
+                    text "Installs & uninstalls"
+                list_item
+                  anchor [ref=128, loc=unstable, url=https://chrome.google.com/webstore/devconsole/cc3138d1-199b-4589-8582-0c6afaa9ffdb/boelpejhcjaadefljbmgecklannljajn/analytics/impressions]
+                    text "Impressions"
+                list_item
+                  anchor [ref=131, loc=unstable, url=https://chrome.google.com/webstore/devconsole/cc3138d1-199b-4589-8582-0c6afaa9ffdb/boelpejhcjaadefljbmgecklannljajn/analytics/users]
+                    text "Users"
+                list_item
+                  anchor [ref=134, loc=unstable, url=https://chrome.google.com/webstore/devconsole/cc3138d1-199b-4589-8582-0c6afaa9ffdb/boelpejhcjaadefljbmgecklannljajn/ratings]
+                    text "Ratings"
+          container "Impressions"
+            container
+            container
+              heading
+                text "Impressions"
+              comboboxgrouping "Date range Last 30 days" [ref=145, loc=role:comboboxgrouping[name="Date range Last 30 days"]]
+                text "Date range"
+                text "​"
+                text "Last 30 days"
+                svg_root
+                container
+            container "Page views"
+              container
+                container
+                  heading
+                    text "Page views"
+                    button "Learn more about this chart" [ref=155, loc=ambiguous]
+                      svg_root
+                  paragraph
+                    text "32"
+                  paragraph
+                    svg_root
+                    text "68.42%"
+                    text "compared to the previous period"
+                container [ref=172, loc=unstable]
+                  svg_root "Aug 8 '26 Aug 10 Aug 12 Aug 14 Aug 16 Aug 18 Aug 20 Aug 22 Aug 24 Aug 26 Aug 28 Aug 30 Sep 1 Sep 3 Sep 5 5 3.8 2.5 1.3 0"
+                    text "Aug 8 '26"
+                    text "Aug 10"
+                    text "Aug 12"
+                    text "Aug 14"
+                    text "Aug 16"
+                    text "Aug 18"
+                    text "Aug 20"
+                    text "Aug 22"
+                    text "Aug 24"
+                    text "Aug 26"
+                    text "Aug 28"
+                    text "Aug 30"
+                    text "Sep 1"
+                    text "Sep 3"
+                    text "Sep 5"
+                    text "5"
+                    text "3.8"
+                    text "2.5"
+                    text "1.3"
+                    text "0"
+                  table
+                    button
+                      table_cell
+                        svg_root
+                      table_cell
+                        text "Page views"
+                  text "A chart showing the total number of page views for this item."
+              button [ref=238, loc=unstable]
+                container
+                container
+                text "Export to CSV"
+            container "Page views by campaign"
+              heading
+                text "Page views by campaign"
+                button "Learn more about this chart" [ref=246, loc=ambiguous]
+                  svg_root
+              text "August 8, 2026"
+              text "to"
+              text "September 5, 2026"
+              container [ref=251, loc=unstable]
+                svg_root
+                text "A chart showing the number of page views by campaign for this item."
+                text "No data to display"
+              button [ref=258, loc=unstable]
+                container
+                text "Export to CSV"
+            container "Top 3 campaigns by page views"
+              heading
+                text "Top 3 campaigns by page views"
+                button "Learn more about this chart" [ref=264, loc=ambiguous]
+                  svg_root
+              text "August 8, 2026"
+              text "to"
+              text "September 5, 2026"
+              container [ref=269, loc=unstable]
+                svg_root
+                text "A chart showing the number of page views by campaign for this item."
+                text "No data to display"
+            container "Page views by source"
+              heading
+                text "Page views by source"
+                button "Learn more about this chart" [ref=280, loc=ambiguous]
+                  svg_root
+              text "August 8, 2026"
+              text "to"
+              text "September 5, 2026"
+              container [ref=285, loc=unstable]
+                svg_root "0 0.4 0.8 1.2 1.6 ext_app_menu 100%"
+                  text "0"
+                  text "0.4"
+                  text "0.8"
+                  text "1.2"
+                  text "1.6"
+                  text "ext_app_menu"
+                  text "100%"
+                text "A chart showing the number of page views by source for this item."
+              button [ref=300, loc=unstable]
+                container
+                text "Export to CSV"
+            container "Top 3 sources by page views"
+              heading
+                text "Top 3 sources by page views"
+                button "Learn more about this chart" [ref=306, loc=ambiguous]
+                  svg_root
+              text "August 8, 2026"
+              text "to"
+              text "September 5, 2026"
+              container [ref=311, loc=unstable]
+                svg_root "Aug 9, 2026 August 16 August 23 August 30 1 0.75 0.5 0.25 0"
+                  text "Aug 9, 2026"
+                  text "August 16"
+                  text "August 23"
+                  text "August 30"
+                  text "1"
+                  text "0.75"
+                  text "0.5"
+                  text "0.25"
+                  text "0"
+                table
+                  button
+                    table_cell
+                      svg_root
+                    table_cell
+                      text "ext_app_menu"
+                text "A chart showing the number of page views by source for this item."
+            container "Page views by medium"
+              heading
+                text "Page views by medium"
+                button "Learn more about this chart" [ref=340, loc=ambiguous]
+                  svg_root
+              text "August 8, 2026"
+              text "to"
+              text "September 5, 2026"
+              container [ref=345, loc=unstable]
+                svg_root
+                text "A chart showing the number of page views by medium for this item."
+                text "No data to display"
+              button [ref=352, loc=unstable]
+                container
+                text "Export to CSV"
+            container "Top 3 mediums by page views"
+              heading
+                text "Top 3 mediums by page views"
+                button "Learn more about this chart" [ref=358, loc=ambiguous]
+                  svg_root
+              text "August 8, 2026"
+              text "to"
+              text "September 5, 2026"
+              container [ref=363, loc=unstable]
+                svg_root
+                text "A chart showing the number of page views by medium for this item."
+                text "No data to display"
+            container "Impressions across the Chrome Web Store"
+              heading
+                text "Impressions across the Chrome Web Store"
+                button "Learn more about this chart" [ref=374, loc=ambiguous]
+                  svg_root
+              paragraph
+                text "236"
+              paragraph
+                svg_root
+                text "17.41%"
+                text "compared to the previous period"
+              container [ref=382, loc=unstable]
+                svg_root "Aug 8 '26 Aug 10 Aug 12 Aug 14 Aug 16 Aug 18 Aug 20 Aug 22 Aug 24 Aug 26 Aug 28 Aug 30 Sep 1 Sep 3 Sep 5 32 24 16 8 0"
+                  text "Aug 8 '26"
+                  text "Aug 10"
+                  text "Aug 12"
+                  text "Aug 14"
+                  text "Aug 16"
+                  text "Aug 18"
+                  text "Aug 20"
+                  text "Aug 22"
+                  text "Aug 24"
+                  text "Aug 26"
+                  text "Aug 28"
+                  text "Aug 30"
+                  text "Sep 1"
+                  text "Sep 3"
+                  text "Sep 5"
+                  text "32"
+                  text "24"
+                  text "16"
+                  text "8"
+                  text "0"
+                table
+                  button
+                    table_cell
+                      svg_root
+                    table_cell
+                      text "Impressions"
+                text "A chart showing the total number of impressions for this item."
+              button [ref=419, loc=unstable]
+                container
+                text "Export to CSV"
+    container
+      heading
+        text "Useful Resources"
+      ordered_list "Useful Resources"
+        list_item
+          anchor [ref=427, loc=href:https://developer.chrome.com/webstore?hl=en, url=https://developer.chrome.com/webstore?hl=en]
+            text "Developer Guide"
+      heading
+        text "Need Help?"
+      ordered_list "Need Help?"
+        list_item
+          anchor [ref=433, loc=href:https://support.google.com/chrome_webstore?p=contact&hl=en, url=https://support.google.com/chrome_webstore?p=contact&hl=en]
+            text "Contact Us"
+        list_item
+          anchor [ref=436, loc=unstable, url=https://chrome.google.com/webstore/devconsole/cc3138d1-199b-4589-8582-0c6afaa9ffdb/boelpejhcjaadefljbmgecklannljajn/analytics/impressions]
+            text "Give Feedback"
+      text "© 2026 Google"
+      text "-"
+      anchor [ref=440, loc=href:https://developer.chrome.com/webstore/terms?hl=en, url=https://developer.chrome.com/webstore/terms?hl=en]
+        text "Developer Agreement"
+      text "-"
+      anchor [ref=443, loc=href:https://www.google.com/intl/en/privacy.html, url=https://www.google.com/intl/en/privacy.html]
+        text "Google Privacy Policy"
